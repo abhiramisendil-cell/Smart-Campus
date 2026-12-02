@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUSORA",
+  "description": "Smart Campus Resource Booking & Conflict Resolution System for academic departments, seminar halls, laboratories, and campus facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
